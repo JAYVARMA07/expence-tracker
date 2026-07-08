@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Personal Finance Tracker</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>
+<i class="fa-solid fa-wallet"></i>
+Personal Finance Tracker
+</h1>
+
+<p class="subtitle">
+Track expenses, analyze spending habits and stay within budget.
+</p>
+
+<div class="cards">
+
+<div class="card income">
+<h3>Total Budget</h3>
+<h2 id="budgetDisplay">₹10000</h2>
+</div>
+
+<div class="card expense">
+<h3>Total Expenses</h3>
+<h2 id="expenseDisplay">₹0</h2>
+</div>
+
+<div class="card balance">
+<h3>Remaining</h3>
+<h2 id="balanceDisplay">₹10000</h2>
+</div>
+
+</div>
+
+<div class="expense-box">
+
+<h2>Add Expense</h2>
+
+<div class="inputs">
+
+<input
+type="text"
+id="title"
+placeholder="Expense Name">
+
+<input
+type="number"
+id="amount"
+placeholder="Amount">
+
+<select id="category">
+
+<option>Food</option>
+<option>Travel</option>
+<option>Shopping</option>
+<option>Entertainment</option>
+<option>Bills</option>
+<option>Education</option>
+<option>Other</option>
+
+</select>
+
+<button onclick="addExpense()">
+<i class="fa-solid fa-plus"></i>
+Add
+</button>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Expense</th>
+<th>Amount</th>
+<th>Category</th>
+<th>Delete</th>
+
+</tr>
+
+</thead>
+
+<tbody id="expenseTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<div class="chart-section">
+
+<div class="chart-card">
+
+<h2>Expense Distribution</h2>
+
+<canvas id="expenseChart"></canvas>
+
+</div>
+
+<div class="summary-card">
+
+<h2>Budget Usage</h2>
+
+<div class="progress">
+
+<div class="progress-bar" id="progressBar"></div>
+
+</div>
+
+<h3 id="summaryText">0% Used</h3>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
